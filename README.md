@@ -3,15 +3,15 @@
 <!--START_SECTION:waka-->
 
 ```java
-From: 01 May 2026 - To: 30 October 2026
+From: 07 June 2026 - To: 06 December 2026
 
-Total Time: 287 hrs 3 mins
+Total Time: 251 hrs 12 mins
 
-Kotlin            259 hrs 6 mins  >>>>>>>>>>>>>>>>>>>>>>>--   90.26 %
-YAML              6 hrs 7 mins    >------------------------   02.13 %
-Java              5 hrs 53 mins   >------------------------   02.05 %
-XML               4 hrs 48 mins   -------------------------   01.68 %
-Java Properties   3 hrs 35 mins   -------------------------   01.25 %
+Kotlin            226 hrs 24 mins >>>>>>>>>>>>>>>>>>>>>>>--   90.12 %
+Java              4 hrs 56 mins   -------------------------   01.97 %
+XML               4 hrs 45 mins   -------------------------   01.90 %
+YAML              4 hrs 44 mins   -------------------------   01.89 %
+JSON              3 hrs 27 mins   -------------------------   01.38 %
 ```
 
 <!--END_SECTION:waka-->
