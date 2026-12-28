@@ -3,7 +3,7 @@
 <!--START_SECTION:waka-->
 
 ```java
-From: 26 June 2026 - To: 25 December 2026
+From: 27 June 2026 - To: 26 December 2026
 
 Total Time: 255 hrs 38 mins
 
